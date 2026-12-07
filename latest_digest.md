@@ -1,121 +1,120 @@
-# 🛰️ TechPulse Daily 技术早报 (2026-12-06)
+# 🛰️ TechPulse Daily 技术早报 (2026-12-07)
 
-> ⚡ 本期精选 **12** 个 GitHub 热门开源项目 (今日 +6,836 Stars) 与 **12** 篇 Hacker News 深度讨论 (3,023 条评论)
+> ⚡ 本期精选 **12** 个 GitHub 热门开源项目 (今日 +8,275 Stars) 与 **12** 篇 Hacker News 深度讨论 (2,908 条评论)
 
 ## 🚀 GitHub Trending 热门开源项目
 
-### 1. [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) `[AI / LLM]`
-- **语言**: General ｜ **今日增速**: ⭐ +1,600 ｜ **总星标**: 135,153 ｜ **Forks**: 14,847
-- **简介**: A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
-- **✨ AI 深度解读**: 【核心定位】专注于 AI / LLM 领域，采用 N/A 构建。 【关键特性】A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
+### 1. [RinDig/icm-architect](https://github.com/RinDig/icm-architect) `[AI / LLM]`
+- **语言**: **Python** ｜ **今日增速**: ⭐ +2,723 ｜ **总星标**: 7,689 ｜ **Forks**: 691
+- **简介**: Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one
+- **✨ AI 深度解读**: 【核心定位】专注于 AI / LLM 领域，采用 Python 构建。 【关键特性】Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one
 
-### 2. [mattpocock/skills](https://github.com/mattpocock/skills) `[AI / LLM]`
-- **语言**: **Shell** ｜ **今日增速**: ⭐ +1,125 ｜ **总星标**: 340,707 ｜ **Forks**: 28,913
-- **简介**: Skills for Real Engineers. Straight from my .agents directory.
-- **✨ AI 深度解读**: 【核心定位】专注于 AI / LLM 领域，采用 Shell 构建。 【关键特性】Skills for Real Engineers. Straight from my .agents directory.
-
-### 3. [thesysdev/openui](https://github.com/thesysdev/openui) `[Web / Frontend]`
-- **语言**: **TypeScript** ｜ **今日增速**: ⭐ +964 ｜ **总星标**: 18,499 ｜ **Forks**: 1,350
-- **简介**: The Open Standard for Generative UI
-- **✨ AI 深度解读**: 【核心定位】专注于 Web / Frontend 领域，采用 TypeScript 构建。 【关键特性】The Open Standard for Generative UI
-
-### 4. [Niko1221/Strata](https://github.com/Niko1221/Strata) `[AI / LLM]`
-- **语言**: **C++** ｜ **今日增速**: ⭐ +804 ｜ **总星标**: 52,328 ｜ **Forks**: 6,060
+### 2. [Niko1221/Strata](https://github.com/Niko1221/Strata) `[AI / LLM]`
+- **语言**: **C++** ｜ **今日增速**: ⭐ +1,170 ｜ **总星标**: 54,948 ｜ **Forks**: 6,340
 - **简介**: Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
 - **✨ AI 深度解读**: 【核心定位】专注于 AI / LLM 领域，采用 C++ 构建。 【关键特性】Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
 
-### 5. [Infisical/infisical](https://github.com/Infisical/infisical) `[AI / LLM]`
-- **语言**: **TypeScript** ｜ **今日增速**: ⭐ +499 ｜ **总星标**: 32,152 ｜ **Forks**: 2,733
+### 3. [thesysdev/openui](https://github.com/thesysdev/openui) `[Web / Frontend]`
+- **语言**: **TypeScript** ｜ **今日增速**: ⭐ +1,056 ｜ **总星标**: 19,739 ｜ **Forks**: 1,488
+- **简介**: The Open Standard for Generative UI
+- **✨ AI 深度解读**: 【核心定位】专注于 Web / Frontend 领域，采用 TypeScript 构建。 【关键特性】The Open Standard for Generative UI
+
+### 4. [Infisical/infisical](https://github.com/Infisical/infisical) `[AI / LLM]`
+- **语言**: **TypeScript** ｜ **今日增速**: ⭐ +702 ｜ **总星标**: 32,750 ｜ **Forks**: 2,840
 - **简介**: Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
 - **✨ AI 深度解读**: 【核心定位】专注于 AI / LLM 领域，采用 TypeScript 构建。 【关键特性】Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
 
-### 6. [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) `[AI / LLM]`
-- **语言**: **Python** ｜ **今日增速**: ⭐ +397 ｜ **总星标**: 77,513 ｜ **Forks**: 12,111
-- **简介**: Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)
-- **✨ AI 深度解读**: 【核心定位】专注于 AI / LLM 领域，采用 Python 构建。 【关键特性】Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)
-
-### 7. [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) `[AI / LLM]`
-- **语言**: **TypeScript** ｜ **今日增速**: ⭐ +345 ｜ **总星标**: 61,095 ｜ **Forks**: 5,053
-- **简介**: Chrome DevTools for coding agents
-- **✨ AI 深度解读**: 【核心定位】专注于 AI / LLM 领域，采用 TypeScript 构建。 【关键特性】Chrome DevTools for coding agents
-
-### 8. [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) `[Systems / Infra]`
-- **语言**: **C++** ｜ **今日增速**: ⭐ +307 ｜ **总星标**: 91,370 ｜ **Forks**: 39,668
-- **简介**: Bitcoin Core integration/staging tree
-- **✨ AI 深度解读**: 【核心定位】专注于 Systems / Infra 领域，采用 C++ 构建。 【关键特性】Bitcoin Core integration/staging tree
-
-### 9. [cursor/plugins](https://github.com/cursor/plugins) `[Open Source]`
-- **语言**: **TypeScript** ｜ **今日增速**: ⭐ +274 ｜ **总星标**: 21,974 ｜ **Forks**: 2,764
-- **简介**: Cursor plugin specification and official plugins
-- **✨ AI 深度解读**: 【核心定位】专注于 Open Source 领域，采用 TypeScript 构建。 【关键特性】Cursor plugin specification and official plugins
-
-### 10. [unslothai/unsloth](https://github.com/unslothai/unsloth) `[AI / LLM]`
-- **语言**: **Python** ｜ **今日增速**: ⭐ +181 ｜ **总星标**: 81,340 ｜ **Forks**: 7,683
+### 5. [unslothai/unsloth](https://github.com/unslothai/unsloth) `[AI / LLM]`
+- **语言**: **Python** ｜ **今日增速**: ⭐ +476 ｜ **总星标**: 81,815 ｜ **Forks**: 7,783
 - **简介**: Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
 - **✨ AI 深度解读**: 【核心定位】专注于 AI / LLM 领域，采用 Python 构建。 【关键特性】Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
 
-### 11. [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) `[AI / LLM]`
-- **语言**: **C++** ｜ **今日增速**: ⭐ +173 ｜ **总星标**: 137,749 ｜ **Forks**: 26,691
-- **简介**: LLM inference in C/C++
-- **✨ AI 深度解读**: 【核心定位】专注于 AI / LLM 领域，采用 C++ 构建。 【关键特性】LLM inference in C/C++
+### 6. [andrewyng/openworker](https://github.com/andrewyng/openworker) `[Open Source]`
+- **语言**: **Python** ｜ **今日增速**: ⭐ +427 ｜ **总星标**: 21,638 ｜ **Forks**: 3,184
+- **✨ AI 深度解读**: 【核心定位】专注于 Open Source 领域，采用 Python 构建。 【关键特性】开源项目
 
-### 12. [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) `[Systems / Infra]`
-- **语言**: **TypeScript** ｜ **今日增速**: ⭐ +167 ｜ **总星标**: 3,345 ｜ **Forks**: 7,372
+### 7. [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) `[AI / LLM]`
+- **语言**: **TypeScript** ｜ **今日增速**: ⭐ +405 ｜ **总星标**: 61,494 ｜ **Forks**: 5,139
+- **简介**: Chrome DevTools for coding agents
+- **✨ AI 深度解读**: 【核心定位】专注于 AI / LLM 领域，采用 TypeScript 构建。 【关键特性】Chrome DevTools for coding agents
+
+### 8. [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) `[Systems / Infra]`
+- **语言**: **TypeScript** ｜ **今日增速**: ⭐ +357 ｜ **总星标**: 3,712 ｜ **Forks**: 7,535
 - **简介**: Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.
 - **✨ AI 深度解读**: 【核心定位】专注于 Systems / Infra 领域，采用 TypeScript 构建。 【关键特性】Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.
+
+### 9. [jundot/omlx](https://github.com/jundot/omlx) `[AI / LLM]`
+- **语言**: **Python** ｜ **今日增速**: ⭐ +306 ｜ **总星标**: 24,850 ｜ **Forks**: 2,468
+- **简介**: LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
+- **✨ AI 深度解读**: 【核心定位】专注于 AI / LLM 领域，采用 Python 构建。 【关键特性】LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
+
+### 10. [jesdga95/basalt](https://github.com/jesdga95/basalt) `[Systems / Infra]`
+- **语言**: **C++** ｜ **今日增速**: ⭐ +304 ｜ **总星标**: 3,625 ｜ **Forks**: 681
+- **简介**: Local inference engine optimized for NVIDIA Blackwell
+- **✨ AI 深度解读**: 【核心定位】专注于 Systems / Infra 领域，采用 C++ 构建。 【关键特性】Local inference engine optimized for NVIDIA Blackwell
+
+### 11. [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) `[Systems / Infra]`
+- **语言**: **C++** ｜ **今日增速**: ⭐ +276 ｜ **总星标**: 91,876 ｜ **Forks**: 39,766
+- **简介**: Bitcoin Core integration/staging tree
+- **✨ AI 深度解读**: 【核心定位】专注于 Systems / Infra 领域，采用 C++ 构建。 【关键特性】Bitcoin Core integration/staging tree
+
+### 12. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) `[AI / LLM]`
+- **语言**: **Python** ｜ **今日增速**: ⭐ +73 ｜ **总星标**: 8,058 ｜ **Forks**: 1,623
+- **简介**: Autonomous Hacking Agent for Red Team
+- **✨ AI 深度解读**: 【核心定位】专注于 AI / LLM 领域，采用 Python 构建。 【关键特性】Autonomous Hacking Agent for Red Team
 
 ---
 
 ## 🔥 Hacker News 科技前沿与深度讨论
 
-### 1. [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) `[人工智能]`
-- **来源**: `anthropic.com` ｜ **热度**: 🔥 1,052 points ｜ **深度讨论**: 💬 [718 条讨论](https://news.ycombinator.com/item?id=50775641)
-- **✨ AI 深度解读**: 【核心看点】来自 anthropic.com 的热议话题，围绕 人工智能 展开。 【讨论热度】获得 1052 点赞与 718 条社区深入讨论。
+### 1. [LLM UI smells and how to avoid them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) `[人工智能]`
+- **来源**: `gist.github.com` ｜ **热度**: 🔥 914 points ｜ **深度讨论**: 💬 [300 条讨论](https://news.ycombinator.com/item?id=50783703)
+- **✨ AI 深度解读**: 【核心看点】来自 gist.github.com 的热议话题，围绕 人工智能 展开。 【讨论热度】获得 914 点赞与 300 条社区深入讨论。
 
-### 2. [Your Attention Costs $100k](https://tornikeo.com/your-attention-costs-100k/) `[前沿观察]`
-- **来源**: `tornikeo.com` ｜ **热度**: 🔥 1,132 points ｜ **深度讨论**: 💬 [466 条讨论](https://news.ycombinator.com/item?id=50772169)
-- **✨ AI 深度解读**: 【核心看点】来自 tornikeo.com 的热议话题，围绕 前沿观察 展开。 【讨论热度】获得 1132 点赞与 466 条社区深入讨论。
+### 2. [Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en) `[人工智能]`
+- **来源**: `hy.tencent.ai` ｜ **热度**: 🔥 870 points ｜ **深度讨论**: 💬 [307 条讨论](https://news.ycombinator.com/item?id=50784883)
+- **✨ AI 深度解读**: 【核心看点】来自 hy.tencent.ai 的热议话题，围绕 人工智能 展开。 【讨论热度】获得 870 点赞与 307 条社区深入讨论。
 
-### 3. [California to require businesses to provide customers with human support](https://calmatters.digitaldemocracy.org/bills/b-29278) `[前沿观察]`
-- **来源**: `calmatters.digitaldemocracy.org` ｜ **热度**: 🔥 666 points ｜ **深度讨论**: 💬 [388 条讨论](https://news.ycombinator.com/item?id=50771319)
-- **✨ AI 深度解读**: 【核心看点】来自 calmatters.digitaldemocracy.org 的热议话题，围绕 前沿观察 展开。 【讨论热度】获得 666 点赞与 388 条社区深入讨论。
+### 3. [Local models are good enough now](https://www.potluria.com/blog/local-models-are-good-enough-now) `[前沿观察]`
+- **来源**: `potluria.com` ｜ **热度**: 🔥 582 points ｜ **深度讨论**: 💬 [456 条讨论](https://news.ycombinator.com/item?id=50783316)
+- **✨ AI 深度解读**: 【核心看点】来自 potluria.com 的热议话题，围绕 前沿观察 展开。 【讨论热度】获得 582 点赞与 456 条社区深入讨论。
 
-### 4. [OpenSSH: "switch default key type generated to ECDSA NISTP384"](https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8) `[前沿观察]`
-- **来源**: `github.com` ｜ **热度**: 🔥 599 points ｜ **深度讨论**: 💬 [298 条讨论](https://news.ycombinator.com/item?id=50772977)
-- **✨ AI 深度解读**: 【核心看点】来自 github.com 的热议话题，围绕 前沿观察 展开。 【讨论热度】获得 599 点赞与 298 条社区深入讨论。
+### 4. [Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI](https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi) `[前沿观察]`
+- **来源**: `newrepublic.com` ｜ **热度**: 🔥 617 points ｜ **深度讨论**: 💬 [349 条讨论](https://news.ycombinator.com/item?id=50787332)
+- **✨ AI 深度解读**: 【核心看点】来自 newrepublic.com 的热议话题，围绕 前沿观察 展开。 【讨论热度】获得 617 点赞与 349 条社区深入讨论。
 
-### 5. [Anthropic is not living up to its ideals](https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals) `[人工智能]`
-- **来源**: `lesswrong.com` ｜ **热度**: 🔥 341 points ｜ **深度讨论**: 💬 [230 条讨论](https://news.ycombinator.com/item?id=50777628)
-- **✨ AI 深度解读**: 【核心看点】来自 lesswrong.com 的热议话题，围绕 人工智能 展开。 【讨论热度】获得 341 点赞与 230 条社区深入讨论。
+### 5. [The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) `[人工智能]`
+- **来源**: `hatchery.build` ｜ **热度**: 🔥 609 points ｜ **深度讨论**: 💬 [182 条讨论](https://news.ycombinator.com/item?id=50779419)
+- **✨ AI 深度解读**: 【核心看点】来自 hatchery.build 的热议话题，围绕 人工智能 展开。 【讨论热度】获得 609 点赞与 182 条社区深入讨论。
 
-### 6. [Mistral Vibe: The coding agent for chonky codebases](https://mistral.ai/products/vibe/) `[人工智能]`
-- **来源**: `mistral.ai` ｜ **热度**: 🔥 380 points ｜ **深度讨论**: 💬 [131 条讨论](https://news.ycombinator.com/item?id=50774578)
-- **✨ AI 深度解读**: 【核心看点】来自 mistral.ai 的热议话题，围绕 人工智能 展开。 【讨论热度】获得 380 点赞与 131 条社区深入讨论。
+### 6. [I randomly started caring about coconut water](https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html) `[前端生态]`
+- **来源**: `natewooding.com` ｜ **热度**: 🔥 419 points ｜ **深度讨论**: 💬 [285 条讨论](https://news.ycombinator.com/item?id=50716851)
+- **✨ AI 深度解读**: 【核心看点】来自 natewooding.com 的热议话题，围绕 前端生态 展开。 【讨论热度】获得 419 点赞与 285 条社区深入讨论。
 
-### 7. [Why not rewrite ESLint in Rust?](https://github.com/eslint/eslint/discussions/21626) `[系统架构]`
-- **来源**: `github.com` ｜ **热度**: 🔥 253 points ｜ **深度讨论**: 💬 [228 条讨论](https://news.ycombinator.com/item?id=50773224)
-- **✨ AI 深度解读**: 【核心看点】来自 github.com 的热议话题，围绕 系统架构 展开。 【讨论热度】获得 253 点赞与 228 条社区深入讨论。
+### 7. [NSA weighing restrictions on AI-powered cryptography work](https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/) `[人工智能]`
+- **来源**: `reuters.com` ｜ **热度**: 🔥 282 points ｜ **深度讨论**: 💬 [281 条讨论](https://news.ycombinator.com/item?id=50787397)
+- **✨ AI 深度解读**: 【核心看点】来自 reuters.com 的热议话题，围绕 人工智能 展开。 【讨论热度】获得 282 点赞与 281 条社区深入讨论。
 
-### 8. [Yes, P-256 is probably cooked](https://www.int08h.com/post/how-cooked-are-your-keys/) `[前沿观察]`
-- **来源**: `int08h.com` ｜ **热度**: 🔥 296 points ｜ **深度讨论**: 💬 [156 条讨论](https://news.ycombinator.com/item?id=50775795)
-- **✨ AI 深度解读**: 【核心看点】来自 int08h.com 的热议话题，围绕 前沿观察 展开。 【讨论热度】获得 296 点赞与 156 条社区深入讨论。
+### 8. [Cracking the cryptogram in a Zürich law firm's window](https://www.dogatekin.com/blog/zurich-cryptogram/) `[前沿观察]`
+- **来源**: `dogatekin.com` ｜ **热度**: 🔥 505 points ｜ **深度讨论**: 💬 [79 条讨论](https://news.ycombinator.com/item?id=50785014)
+- **✨ AI 深度解读**: 【核心看点】来自 dogatekin.com 的热议话题，围绕 前沿观察 展开。 【讨论热度】获得 505 点赞与 79 条社区深入讨论。
 
-### 9. [Owls in Towels](https://owlsintowels.org/) `[前沿观察]`
-- **来源**: `owlsintowels.org` ｜ **热度**: 🔥 411 points ｜ **深度讨论**: 💬 [42 条讨论](https://news.ycombinator.com/item?id=50761662)
-- **✨ AI 深度解读**: 【核心看点】来自 owlsintowels.org 的热议话题，围绕 前沿观察 展开。 【讨论热度】获得 411 点赞与 42 条社区深入讨论。
+### 9. [OpenAI's CFO reveals "$3B ad run rate" was annualized off one day](https://twitter.com/ns123abc/status/2128911006709457268) `[人工智能]`
+- **来源**: `twitter.com` ｜ **热度**: 🔥 344 points ｜ **深度讨论**: 💬 [196 条讨论](https://news.ycombinator.com/item?id=50784182)
+- **✨ AI 深度解读**: 【核心看点】来自 twitter.com 的热议话题，围绕 人工智能 展开。 【讨论热度】获得 344 点赞与 196 条社区深入讨论。
 
-### 10. [RSS Still Works](https://toolbox.rss.here.now/) `[前沿观察]`
-- **来源**: `toolbox.rss.here.now` ｜ **热度**: 🔥 302 points ｜ **深度讨论**: 💬 [101 条讨论](https://news.ycombinator.com/item?id=50778105)
-- **✨ AI 深度解读**: 【核心看点】来自 toolbox.rss.here.now 的热议话题，围绕 前沿观察 展开。 【讨论热度】获得 302 点赞与 101 条社区深入讨论。
+### 10. [Anonymous Lean proof of resolution of singularities](https://www.math.ias.edu/~bhatt/resolutions/index.html) `[前端生态]`
+- **来源**: `math.ias.edu` ｜ **热度**: 🔥 338 points ｜ **深度讨论**: 💬 [193 条讨论](https://news.ycombinator.com/item?id=50790089)
+- **✨ AI 深度解读**: 【核心看点】来自 math.ias.edu 的热议话题，围绕 前端生态 展开。 【讨论热度】获得 338 点赞与 193 条社区深入讨论。
 
-### 11. [The need for at least a third mobile OS option](https://blog.ovalerio.net/archives/3359) `[前沿观察]`
-- **来源**: `blog.ovalerio.net` ｜ **热度**: 🔥 219 points ｜ **深度讨论**: 💬 [152 条讨论](https://news.ycombinator.com/item?id=50776982)
-- **✨ AI 深度解读**: 【核心看点】来自 blog.ovalerio.net 的热议话题，围绕 前沿观察 展开。 【讨论热度】获得 219 点赞与 152 条社区深入讨论。
+### 11. [Mt. Gox still hasn't finished paying creditors, 12 years on](https://blog.everstrike.io/mt-gox-repayment-timeline/) `[前沿观察]`
+- **来源**: `blog.everstrike.io` ｜ **热度**: 🔥 305 points ｜ **深度讨论**: 💬 [199 条讨论](https://news.ycombinator.com/item?id=50784058)
+- **✨ AI 深度解读**: 【核心看点】来自 blog.everstrike.io 的热议话题，围绕 前沿观察 展开。 【讨论热度】获得 305 点赞与 199 条社区深入讨论。
 
-### 12. [My second-hand 5G router came with a Tailscale backdoor named after me](https://blog.euhe.eu/posts/second-hand-router-backdoor/) `[前沿观察]`
-- **来源**: `blog.euhe.eu` ｜ **热度**: 🔥 232 points ｜ **深度讨论**: 💬 [113 条讨论](https://news.ycombinator.com/item?id=50772179)
-- **✨ AI 深度解读**: 【核心看点】来自 blog.euhe.eu 的热议话题，围绕 前沿观察 展开。 【讨论热度】获得 232 点赞与 113 条社区深入讨论。
+### 12. [Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>](https://chetaslua.github.io/pelican-ride/) `[前沿观察]`
+- **来源**: `chetaslua.github.io` ｜ **热度**: 🔥 381 points ｜ **深度讨论**: 💬 [81 条讨论](https://news.ycombinator.com/item?id=50790743)
+- **✨ AI 深度解读**: 【核心看点】来自 chetaslua.github.io 的热议话题，围绕 前沿观察 展开。 【讨论热度】获得 381 点赞与 81 条社区深入讨论。
 
 ---
 
-*本期早报由 TechPulse 自动聚合生成于 2026-12-06 07:23:49 ｜ [在线主页](https://husnda.github.io/techpulse-daily/) ｜ [RSS 订阅](https://husnda.github.io/techpulse-daily/feed.xml)*
+*本期早报由 TechPulse 自动聚合生成于 2026-12-07 07:58:12 ｜ [在线主页](https://husnda.github.io/techpulse-daily/) ｜ [RSS 订阅](https://husnda.github.io/techpulse-daily/feed.xml)*
