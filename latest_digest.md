@@ -1,121 +1,120 @@
-# 🛰️ TechPulse Daily 技术早报 (2026-12-22)
+# 🛰️ TechPulse Daily 技术早报 (2026-12-23)
 
-> ⚡ 本期精选 **12** 个 GitHub 热门开源项目 (今日 +11,193 Stars) 与 **12** 篇 Hacker News 深度讨论 (4,640 条评论)
+> ⚡ 本期精选 **12** 个 GitHub 热门开源项目 (今日 +13,791 Stars) 与 **12** 篇 Hacker News 深度讨论 (5,140 条评论)
 
 ## 🚀 GitHub Trending 热门开源项目
 
-### 1. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) `[AI / LLM]`
-- **语言**: **TypeScript** ｜ **今日增速**: ⭐ +1,926 ｜ **总星标**: 9,377 ｜ **Forks**: 595
-- **简介**: Cinematic launch films and motion design from code, directed by your coding agent.
-- **✨ AI 深度解读**: 【核心定位】专注于 AI / LLM 领域，采用 TypeScript 构建。 【关键特性】Cinematic launch films and motion design from code, directed by your coding agent.
+### 1. [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) `[AI / LLM]`
+- **语言**: **Python** ｜ **今日增速**: ⭐ +2,518 ｜ **总星标**: 9,387 ｜ **Forks**: 809
+- **简介**: NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.
+- **✨ AI 深度解读**: 【核心定位】专注于 AI / LLM 领域，采用 Python 构建。 【关键特性】NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.
 
 ### 2. [google/GNM](https://github.com/google/GNM) `[AI / LLM]`
-- **语言**: **Python** ｜ **今日增速**: ⭐ +1,839 ｜ **总星标**: 7,222 ｜ **Forks**: 632
+- **语言**: **Python** ｜ **今日增速**: ⭐ +2,312 ｜ **总星标**: 8,432 ｜ **Forks**: 763
 - **简介**: An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
 - **✨ AI 深度解读**: 【核心定位】专注于 AI / LLM 领域，采用 Python 构建。 【关键特性】An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
 
-### 3. [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) `[Open Source]`
-- **语言**: **Python** ｜ **今日增速**: ⭐ +1,640 ｜ **总星标**: 133,561 ｜ **Forks**: 15,000
-- **简介**: VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
-- **✨ AI 深度解读**: 【核心定位】专注于 Open Source 领域，采用 Python 构建。 【关键特性】VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
+### 3. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) `[AI / LLM]`
+- **语言**: **TypeScript** ｜ **今日增速**: ⭐ +1,949 ｜ **总星标**: 10,734 ｜ **Forks**: 664
+- **简介**: Cinematic launch films and motion design from code, directed by your coding agent.
+- **✨ AI 深度解读**: 【核心定位】专注于 AI / LLM 领域，采用 TypeScript 构建。 【关键特性】Cinematic launch films and motion design from code, directed by your coding agent.
 
 ### 4. [openhackai/OpenHack](https://github.com/openhackai/OpenHack) `[Security]`
-- **语言**: **TypeScript** ｜ **今日增速**: ⭐ +1,134 ｜ **总星标**: 4,357 ｜ **Forks**: 697
+- **语言**: **TypeScript** ｜ **今日增速**: ⭐ +1,089 ｜ **总星标**: 5,183 ｜ **Forks**: 799
 - **简介**: The #1 Open Source Pentest Harness
 - **✨ AI 深度解读**: 【核心定位】专注于 Security 领域，采用 TypeScript 构建。 【关键特性】The #1 Open Source Pentest Harness
 
-### 5. [fastrepl/anarlog](https://github.com/fastrepl/anarlog) `[Systems / Infra]`
-- **语言**: **Rust** ｜ **今日增速**: ⭐ +793 ｜ **总星标**: 12,762 ｜ **Forks**: 982
-- **简介**: Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
-- **✨ AI 深度解读**: 【核心定位】专注于 Systems / Infra 领域，采用 Rust 构建。 【关键特性】Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
-
-### 6. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) `[AI / LLM]`
-- **语言**: **Python** ｜ **今日增速**: ⭐ +753 ｜ **总星标**: 53,695 ｜ **Forks**: 7,726
-- **简介**: 3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
-- **✨ AI 深度解读**: 【核心定位】专注于 AI / LLM 领域，采用 Python 构建。 【关键特性】3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
-
-### 7. [NVIDIA/garak](https://github.com/NVIDIA/garak) `[AI / LLM]`
-- **语言**: **Python** ｜ **今日增速**: ⭐ +678 ｜ **总星标**: 12,093 ｜ **Forks**: 1,846
+### 5. [NVIDIA/garak](https://github.com/NVIDIA/garak) `[AI / LLM]`
+- **语言**: **Python** ｜ **今日增速**: ⭐ +1,025 ｜ **总星标**: 12,630 ｜ **Forks**: 1,883
 - **简介**: the LLM vulnerability scanner
 - **✨ AI 深度解读**: 【核心定位】专注于 AI / LLM 领域，采用 Python 构建。 【关键特性】the LLM vulnerability scanner
 
-### 8. [affaan-m/ECC](https://github.com/affaan-m/ECC) `[AI / LLM]`
-- **语言**: **JavaScript** ｜ **今日增速**: ⭐ +616 ｜ **总星标**: 326,433 ｜ **Forks**: 47,670
-- **简介**: The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
-- **✨ AI 深度解读**: 【核心定位】专注于 AI / LLM 领域，采用 JavaScript 构建。 【关键特性】The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
-
-### 9. [MengTo/Skills](https://github.com/MengTo/Skills) `[AI / LLM]`
-- **语言**: **HTML** ｜ **今日增速**: ⭐ +505 ｜ **总星标**: 12,683 ｜ **Forks**: 1,368
+### 6. [MengTo/Skills](https://github.com/MengTo/Skills) `[AI / LLM]`
+- **语言**: **HTML** ｜ **今日增速**: ⭐ +920 ｜ **总星标**: 13,275 ｜ **Forks**: 1,399
 - **简介**: Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.
 - **✨ AI 深度解读**: 【核心定位】专注于 AI / LLM 领域，采用 HTML 构建。 【关键特性】Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.
 
-### 10. [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) `[AI / LLM]`
-- **语言**: **JavaScript** ｜ **今日增速**: ⭐ +471 ｜ **总星标**: 1,270 ｜ **Forks**: 371
-- **简介**: The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.
-- **✨ AI 深度解读**: 【核心定位】专注于 AI / LLM 领域，采用 JavaScript 构建。 【关键特性】The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.
+### 7. [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) `[AI / LLM]`
+- **语言**: **Python** ｜ **今日增速**: ⭐ +838 ｜ **总星标**: 42,614 ｜ **Forks**: 6,762
+- **简介**: "Vibe-Trading: Your Personal Trading Agent"
+- **✨ AI 深度解读**: 【核心定位】专注于 AI / LLM 领域，采用 Python 构建。 【关键特性】"Vibe-Trading: Your Personal Trading Agent"
 
-### 11. [1jehuang/jcode](https://github.com/1jehuang/jcode) `[AI / LLM]`
-- **语言**: **Rust** ｜ **今日增速**: ⭐ +442 ｜ **总星标**: 23,535 ｜ **Forks**: 2,765
-- **简介**: High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows
-- **✨ AI 深度解读**: 【核心定位】专注于 AI / LLM 领域，采用 Rust 构建。 【关键特性】High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows
+### 8. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) `[AI / LLM]`
+- **语言**: **Python** ｜ **今日增速**: ⭐ +828 ｜ **总星标**: 54,321 ｜ **Forks**: 7,784
+- **简介**: 3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+- **✨ AI 深度解读**: 【核心定位】专注于 AI / LLM 领域，采用 Python 构建。 【关键特性】3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 
-### 12. [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) `[AI / LLM]`
-- **语言**: **C++** ｜ **今日增速**: ⭐ +396 ｜ **总星标**: 11,781 ｜ **Forks**: 1,272
+### 9. [fastrepl/anarlog](https://github.com/fastrepl/anarlog) `[Systems / Infra]`
+- **语言**: **Rust** ｜ **今日增速**: ⭐ +802 ｜ **总星标**: 13,388 ｜ **Forks**: 1,013
+- **简介**: Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
+- **✨ AI 深度解读**: 【核心定位】专注于 Systems / Infra 领域，采用 Rust 构建。 【关键特性】Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
+
+### 10. [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) `[AI / LLM]`
+- **语言**: **C++** ｜ **今日增速**: ⭐ +568 ｜ **总星标**: 12,253 ｜ **Forks**: 1,295
 - **简介**: A high-performance distributed file system designed to address the challenges of AI training and inference workloads.
 - **✨ AI 深度解读**: 【核心定位】专注于 AI / LLM 领域，采用 C++ 构建。 【关键特性】A high-performance distributed file system designed to address the challenges of AI training and inference workloads.
+
+### 11. [google-research/harness2](https://github.com/google-research/harness2) `[Open Source]`
+- **语言**: **Python** ｜ **今日增速**: ⭐ +510 ｜ **总星标**: 32,605 ｜ **Forks**: 3,218
+- **✨ AI 深度解读**: 【核心定位】专注于 Open Source 领域，采用 Python 构建。 【关键特性】开源项目
+
+### 12. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) `[Systems / Infra]`
+- **语言**: **Python** ｜ **今日增速**: ⭐ +432 ｜ **总星标**: 167,607 ｜ **Forks**: 17,530
+- **简介**: An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
+- **✨ AI 深度解读**: 【核心定位】专注于 Systems / Infra 领域，采用 Python 构建。 【关键特性】An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
 
 ---
 
 ## 🔥 Hacker News 科技前沿与深度讨论
 
-### 1. [Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) `[人工智能]`
-- **来源**: `anthropic.com` ｜ **热度**: 🔥 1,114 points ｜ **深度讨论**: 💬 [1,249 条讨论](https://news.ycombinator.com/item?id=50995718)
-- **✨ AI 深度解读**: 【核心看点】来自 anthropic.com 的热议话题，围绕 人工智能 展开。 【讨论热度】获得 1114 点赞与 1249 条社区深入讨论。
+### 1. [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) `[人工智能]`
+- **来源**: `comentr.com` ｜ **热度**: 🔥 1,700 points ｜ **深度讨论**: 💬 [514 条讨论](https://news.ycombinator.com/item?id=51002442)
+- **✨ AI 深度解读**: 【核心看点】来自 comentr.com 的热议话题，围绕 人工智能 展开。 【讨论热度】获得 1700 点赞与 514 条社区深入讨论。
 
-### 2. ["I can't give you that tokenizer"](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1) `[人工智能]`
-- **来源**: `claude.ai` ｜ **热度**: 🔥 1,602 points ｜ **深度讨论**: 💬 [481 条讨论](https://news.ycombinator.com/item?id=50999227)
-- **✨ AI 深度解读**: 【核心看点】来自 claude.ai 的热议话题，围绕 人工智能 展开。 【讨论热度】获得 1602 点赞与 481 条社区深入讨论。
+### 2. [Starship Caught](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt) `[前沿观察]`
+- **来源**: `space.com` ｜ **热度**: 🔥 1,297 points ｜ **深度讨论**: 💬 [687 条讨论](https://news.ycombinator.com/item?id=51012156)
+- **✨ AI 深度解读**: 【核心看点】来自 space.com 的热议话题，围绕 前沿观察 展开。 【讨论热度】获得 1297 点赞与 687 条社区深入讨论。
 
-### 3. [Not a great way for paying back what you learned from others](https://twitter.com/arthurmensch/status/2134902728568774739) `[前沿观察]`
-- **来源**: `twitter.com` ｜ **热度**: 🔥 1,332 points ｜ **深度讨论**: 💬 [555 条讨论](https://news.ycombinator.com/item?id=50988103)
-- **✨ AI 深度解读**: 【核心看点】来自 twitter.com 的热议话题，围绕 前沿观察 展开。 【讨论热度】获得 1332 点赞与 555 条社区深入讨论。
+### 3. [Ask HN: Any way we could have an additional, non-AI frontpage?](https://news.ycombinator.com/item?id=51004044) `[Ask HN]`
+- **来源**: `news.ycombinator.com` ｜ **热度**: 🔥 1,268 points ｜ **深度讨论**: 💬 [567 条讨论](https://news.ycombinator.com/item?id=51004044)
+- **✨ AI 深度解读**: 【核心看点】来自 news.ycombinator.com 的热议话题，围绕 Ask HN 展开。 【讨论热度】获得 1268 点赞与 567 条社区深入讨论。
 
-### 4. [I hope Anthropic don’t bring an end to our luck](https://simmsreeve.com/blog/lucky/) `[人工智能]`
-- **来源**: `simmsreeve.com` ｜ **热度**: 🔥 879 points ｜ **深度讨论**: 💬 [458 条讨论](https://news.ycombinator.com/item?id=50991352)
-- **✨ AI 深度解读**: 【核心看点】来自 simmsreeve.com 的热议话题，围绕 人工智能 展开。 【讨论热度】获得 879 点赞与 458 条社区深入讨论。
+### 4. [Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896) `[Ask HN]`
+- **来源**: `news.ycombinator.com` ｜ **热度**: 🔥 1,307 points ｜ **深度讨论**: 💬 [526 条讨论](https://news.ycombinator.com/item?id=51002896)
+- **✨ AI 深度解读**: 【核心看点】来自 news.ycombinator.com 的热议话题，围绕 Ask HN 展开。 【讨论热度】获得 1307 点赞与 526 条社区深入讨论。
 
-### 5. [OpenAI Voyager](https://openai.com/index/voyager/) `[人工智能]`
-- **来源**: `openai.com` ｜ **热度**: 🔥 608 points ｜ **深度讨论**: 💬 [404 条讨论](https://news.ycombinator.com/item?id=50990681)
-- **✨ AI 深度解读**: 【核心看点】来自 openai.com 的热议话题，围绕 人工智能 展开。 【讨论热度】获得 608 点赞与 404 条社区深入讨论。
+### 5. [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/) `[人工智能]`
+- **来源**: `mistral.ai` ｜ **热度**: 🔥 1,413 points ｜ **深度讨论**: 💬 [275 条讨论](https://news.ycombinator.com/item?id=51008586)
+- **✨ AI 深度解读**: 【核心看点】来自 mistral.ai 的热议话题，围绕 人工智能 展开。 【讨论热度】获得 1413 点赞与 275 条社区深入讨论。
 
-### 6. [Pi Roam](https://pi.dev/roam) `[前沿观察]`
-- **来源**: `pi.dev` ｜ **热度**: 🔥 773 points ｜ **深度讨论**: 💬 [218 条讨论](https://news.ycombinator.com/item?id=50993391)
-- **✨ AI 深度解读**: 【核心看点】来自 pi.dev 的热议话题，围绕 前沿观察 展开。 【讨论热度】获得 773 点赞与 218 条社区深入讨论。
+### 6. [I'm canceling my Anthropic Max subscription](https://news.ycombinator.com/item?id=51002983) `[人工智能]`
+- **来源**: `news.ycombinator.com` ｜ **热度**: 🔥 1,265 points ｜ **深度讨论**: 💬 [350 条讨论](https://news.ycombinator.com/item?id=51002983)
+- **✨ AI 深度解读**: 【核心看点】来自 news.ycombinator.com 的热议话题，围绕 人工智能 展开。 【讨论热度】获得 1265 点赞与 350 条社区深入讨论。
 
-### 7. [There's currently no reason to use Fable 5.2 or Opus 5.5](https://micjm.com/blog/fable-5-2-and-opus-5-5/) `[前沿观察]`
-- **来源**: `micjm.com` ｜ **热度**: 🔥 625 points ｜ **深度讨论**: 💬 [334 条讨论](https://news.ycombinator.com/item?id=50994244)
-- **✨ AI 深度解读**: 【核心看点】来自 micjm.com 的热议话题，围绕 前沿观察 展开。 【讨论热度】获得 625 点赞与 334 条社区深入讨论。
+### 7. [Linux on Apple Silicon M1-M6](https://aurorasilicon.org/) `[系统架构]`
+- **来源**: `aurorasilicon.org` ｜ **热度**: 🔥 813 points ｜ **深度讨论**: 💬 [666 条讨论](https://news.ycombinator.com/item?id=51006486)
+- **✨ AI 深度解读**: 【核心看点】来自 aurorasilicon.org 的热议话题，围绕 系统架构 展开。 【讨论热度】获得 813 点赞与 666 条社区深入讨论。
 
-### 8. [Upload your agent logs to accelerate open-source LLM research](https://commontraces.org/) `[人工智能]`
-- **来源**: `commontraces.org` ｜ **热度**: 🔥 628 points ｜ **深度讨论**: 💬 [237 条讨论](https://news.ycombinator.com/item?id=50996047)
-- **✨ AI 深度解读**: 【核心看点】来自 commontraces.org 的热议话题，围绕 人工智能 展开。 【讨论热度】获得 628 点赞与 237 条社区深入讨论。
+### 8. [Ask HN: Are you going to stop using Claude at work?](https://news.ycombinator.com/item?id=51010756) `[Ask HN]`
+- **来源**: `news.ycombinator.com` ｜ **热度**: 🔥 496 points ｜ **深度讨论**: 💬 [502 条讨论](https://news.ycombinator.com/item?id=51010756)
+- **✨ AI 深度解读**: 【核心看点】来自 news.ycombinator.com 的热议话题，围绕 Ask HN 展开。 【讨论热度】获得 496 点赞与 502 条社区深入讨论。
 
-### 9. [Don't cancel your subscriptions, open-source your traces](https://www.jonat.li/writing/share-your-traces) `[前沿观察]`
-- **来源**: `jonat.li` ｜ **热度**: 🔥 789 points ｜ **深度讨论**: 💬 [4 条讨论](https://news.ycombinator.com/item?id=50997088)
-- **✨ AI 深度解读**: 【核心看点】来自 jonat.li 的热议话题，围绕 前沿观察 展开。 【讨论热度】获得 789 点赞与 4 条社区深入讨论。
+### 9. [Claude Opus 5.6 requires data retention by default](https://claude.com/changelog/claude-opus-5-6-data-retention) `[人工智能]`
+- **来源**: `claude.com` ｜ **热度**: 🔥 642 points ｜ **深度讨论**: 💬 [272 条讨论](https://news.ycombinator.com/item?id=51009951)
+- **✨ AI 深度解读**: 【核心看点】来自 claude.com 的热议话题，围绕 人工智能 展开。 【讨论热度】获得 642 点赞与 272 条社区深入讨论。
 
-### 10. [Ask HN: So, where is all the improvement?](https://news.ycombinator.com/item?id=50993690) `[Ask HN]`
-- **来源**: `news.ycombinator.com` ｜ **热度**: 🔥 302 points ｜ **深度讨论**: 💬 [382 条讨论](https://news.ycombinator.com/item?id=50993690)
-- **✨ AI 深度解读**: 【核心看点】来自 news.ycombinator.com 的热议话题，围绕 Ask HN 展开。 【讨论热度】获得 302 点赞与 382 条社区深入讨论。
+### 10. [Ask HN: Best book you read in 2026?](https://news.ycombinator.com/item?id=51008021) `[Ask HN]`
+- **来源**: `news.ycombinator.com` ｜ **热度**: 🔥 302 points ｜ **深度讨论**: 💬 [447 条讨论](https://news.ycombinator.com/item?id=51008021)
+- **✨ AI 深度解读**: 【核心看点】来自 news.ycombinator.com 的热议话题，围绕 Ask HN 展开。 【讨论热度】获得 302 点赞与 447 条社区深入讨论。
 
-### 11. [Meta Spies on Muse Conversations](https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html) `[前端生态]`
-- **来源**: `schneier.com` ｜ **热度**: 🔥 479 points ｜ **深度讨论**: 💬 [170 条讨论](https://news.ycombinator.com/item?id=50989599)
-- **✨ AI 深度解读**: 【核心看点】来自 schneier.com 的热议话题，围绕 前端生态 展开。 【讨论热度】获得 479 点赞与 170 条社区深入讨论。
+### 11. [Bosch launches official heat pump APIs for local and remote access](https://developer.bosch-homecomfortgroup.com/) `[前沿观察]`
+- **来源**: `developer.bosch-homecomfortgroup.com` ｜ **热度**: 🔥 485 points ｜ **深度讨论**: 💬 [256 条讨论](https://news.ycombinator.com/item?id=51005157)
+- **✨ AI 深度解读**: 【核心看点】来自 developer.bosch-homecomfortgroup.com 的热议话题，围绕 前沿观察 展开。 【讨论热度】获得 485 点赞与 256 条社区深入讨论。
 
-### 12. [Google Antigravity on Android and iOS](https://antigravity.google/blog/antigravity-mobile/) `[前沿观察]`
-- **来源**: `antigravity.google` ｜ **热度**: 🔥 451 points ｜ **深度讨论**: 💬 [148 条讨论](https://news.ycombinator.com/item?id=50994007)
-- **✨ AI 深度解读**: 【核心看点】来自 antigravity.google 的热议话题，围绕 前沿观察 展开。 【讨论热度】获得 451 点赞与 148 条社区深入讨论。
+### 12. [Tell HN: Upvote interesting stories on /newest](https://news.ycombinator.com/item?id=51008888) `[前沿观察]`
+- **来源**: `news.ycombinator.com` ｜ **热度**: 🔥 675 points ｜ **深度讨论**: 💬 [78 条讨论](https://news.ycombinator.com/item?id=51008888)
+- **✨ AI 深度解读**: 【核心看点】来自 news.ycombinator.com 的热议话题，围绕 前沿观察 展开。 【讨论热度】获得 675 点赞与 78 条社区深入讨论。
 
 ---
 
-*本期早报由 TechPulse 自动聚合生成于 2026-12-22 06:38:33 ｜ [在线主页](https://husnda.github.io/techpulse-daily/) ｜ [RSS 订阅](https://husnda.github.io/techpulse-daily/feed.xml)*
+*本期早报由 TechPulse 自动聚合生成于 2026-12-23 05:53:08 ｜ [在线主页](https://husnda.github.io/techpulse-daily/) ｜ [RSS 订阅](https://husnda.github.io/techpulse-daily/feed.xml)*
